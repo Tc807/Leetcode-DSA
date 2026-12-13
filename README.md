@@ -1,2 +1,2 @@
-# Leetcode
-DSA Leetcode Solutions
+# Leetcode & GFG
+DSA Leetcode and GFG Solutions
